@@ -14,7 +14,7 @@
 
 - `index.html`, `manifest.webmanifest`, `sw.js`, `icons/`: само приложение.
 - `api/claude.js`: серверная функция. Только она знает ключ API и обращается к Claude (модель `claude-opus-5-5`). Если модель отказывается отвечать, запрос автоматически уходит на запасную модель (`fallbacks: "default"`).
-- `server.mjs`: запуск на своём компьютере для проверки.
+- `dev/local-server.mjs`: запуск на своём компьютере для проверки.
 
 ## Запуск на Vercel (бесплатный тариф)
 
@@ -35,7 +35,7 @@
 
 ```bash
 npm install
-ANTHROPIC_API_KEY=ваш_ключ APP_PASSWORD=1234 node server.mjs
+ANTHROPIC_API_KEY=ваш_ключ APP_PASSWORD=1234 node dev/local-server.mjs
 # откройте http://localhost:3000
 ```
 

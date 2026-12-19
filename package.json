@@ -2,7 +2,13 @@
   "name": "kulinaria",
   "private": true,
   "type": "module",
-  "scripts": { "start": "node server.mjs" },
-  "dependencies": { "@anthropic-ai/sdk": "^1.23.0" },
-  "engines": { "node": ">=20" }
+  "scripts": {
+    "dev": "node dev/local-server.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
 }
